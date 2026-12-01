@@ -1,0 +1,37 @@
+{
+  "list": "r-sig-epi",
+  "description": "",
+  "month": "2026-12",
+  "messages": [
+    {
+      "id": "msg-212e3a3d7a6a",
+      "message_id": "<5IJfCS6KR2aZyq3Z7LBQbQ@geopod-ismtpd-0>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-01T15:05:46Z",
+      "subject": "[R-sig-Epi] Regression for Epidemiological Data - livestream seminar",
+      "subject_clean": "Regression for Epidemiological Data - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-EPI members\n\nA reminder - Choosing an analytical approach requires attention to both prediction and interpretation. Regression Models for High Dimensional Data is a seminar livestreaming December 3 with Holmes Finch (Department of Educational Psychology - Ball State University). Penalised regression can help epidemiologists analyse datasets with many correlated predictors relative to the sample size. Lasso, ridge and elastic net offer different approaches to shrinkage and variable selection. Participants can use R to tune models and evaluate prediction error.\n\nDetails and registration: https://instats.org/seminar/regression-models-for-high-dimensional-d\nFurther information is available on the seminar page.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-EPI members\n\nA reminder - Choosing an analytical approach requires attention to both prediction and interpretation. Regression Models for High Dimensional Data is a seminar livestreaming D",
+      "thread_id": "thread-212e3a3d7a6a",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000694.html"
+    }
+  ],
+  "threads": [
+    {
+      "id": "thread-212e3a3d7a6a",
+      "subject": "Regression for Epidemiological Data - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-01T15:05:46Z",
+      "last_reply": "2026-12-01T15:05:46Z",
+      "root_message_id": "msg-212e3a3d7a6a"
+    }
+  ]
+}
