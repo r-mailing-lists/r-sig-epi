@@ -19,6 +19,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000694.html"
+    },
+    {
+      "id": "msg-1566778e3851",
+      "message_id": "<qN4-TSKJRDC8AQphmi8R4Q@geopod-ismtpd-6>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-03T15:10:24Z",
+      "subject": "[R-sig-Epi] AI Agent Costs in Epidemiology - livestream seminar",
+      "subject_clean": "AI Agent Costs in Epidemiology - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-EPI members\n\nA reminder - AI-assisted software development raises practical budgeting questions for researchers working with epidemiological data. Managing AI Agent Costs and Token Budgets is a seminar livestreaming December 7 with Peter Gruber (USI Universit? della Svizzera Italiana). Measure token use and spending by task to understand the costs of AI-assisted research workflows. Epidemiological researchers using R can apply model selection and context management when developing analysis or display tools. Prompt caching and batching offer further ways to manage spending.\n\nDetails and registration: https://instats.org/seminar/managing-ai-agent-costs-and-token-budget\nThe seminar page includes the full schedule and registration details.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-EPI members\n\nA reminder - AI-assisted software development raises practical budgeting questions for researchers working with epidemiological data. Managing AI Agent Costs and Token Budgets",
+      "thread_id": "thread-1566778e3851",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000695.html"
     }
   ],
   "threads": [
@@ -32,6 +49,17 @@
       "started": "2026-12-01T15:05:46Z",
       "last_reply": "2026-12-01T15:05:46Z",
       "root_message_id": "msg-212e3a3d7a6a"
+    },
+    {
+      "id": "thread-1566778e3851",
+      "subject": "AI Agent Costs in Epidemiology - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-03T15:10:24Z",
+      "last_reply": "2026-12-03T15:10:24Z",
+      "root_message_id": "msg-1566778e3851"
     }
   ]
 }
