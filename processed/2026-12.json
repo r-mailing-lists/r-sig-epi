@@ -36,6 +36,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000695.html"
+    },
+    {
+      "id": "msg-b1144ac972b8",
+      "message_id": "<v7mZagFJRFCLo-EvfEJO8w@geopod-ismtpd-2>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-07T15:00:04Z",
+      "subject": "[R-sig-Epi] Instrumental Variables in Epidemiology - livestream seminar",
+      "subject_clean": "Instrumental Variables in Epidemiology - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-EPI members\n\nA reminder - Treatment assignment and treatment received can lead to different conclusions in health research. Instrumental Variables for Causal Inference is a 2-day seminar livestreaming December 7 and 10 with Luke Keele (Perelman School of Medicine, University of Pennsylvania). Instrumental-variable estimation can help epidemiologists examine causal effects when treatment uptake is incomplete or exposure is confounded. A vitamin A trial provides an applied example for distinguishing assignment effects from treatment effects. Participants can reproduce analyses in R and assess instrument strength before interpreting estimates.\n\nDetails and registration: https://instats.org/seminar/instrumental-variables-for-causal-infere\nPlease circulate this reminder if it is relevant to colleagues or students.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-EPI members\n\nA reminder - Treatment assignment and treatment received can lead to different conclusions in health research. Instrumental Variables for Causal Inference is a 2-day seminar l",
+      "thread_id": "thread-b1144ac972b8",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000696.html"
     }
   ],
   "threads": [
@@ -60,6 +77,17 @@
       "started": "2026-12-03T15:10:24Z",
       "last_reply": "2026-12-03T15:10:24Z",
       "root_message_id": "msg-1566778e3851"
+    },
+    {
+      "id": "thread-b1144ac972b8",
+      "subject": "Instrumental Variables in Epidemiology - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-07T15:00:04Z",
+      "last_reply": "2026-12-07T15:00:04Z",
+      "root_message_id": "msg-b1144ac972b8"
     }
   ]
 }
