@@ -53,6 +53,23 @@
       "thread_depth": 0,
       "month": "2026-12",
       "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000696.html"
+    },
+    {
+      "id": "msg-2bcdd144697a",
+      "message_id": "<Hc53w2bXQeaa5e-uO-xiRA@geopod-ismtpd-0>",
+      "from_name": "mzyphur m@iii@g oii i@st@ts@org",
+      "from_email_hash": "252b54e096b1cc2b7cae76e00ed703f3596525227cfc47687b655cf5c7e64f69",
+      "date": "2026-12-08T15:06:49Z",
+      "subject": "[R-sig-Epi] AI analysis for epidemiological data - livestream seminar",
+      "subject_clean": "AI analysis for epidemiological data - livestream seminar",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Hello R-SIG-EPI members\n\nA reminder - Epidemiological findings depend on careful checks from data preparation through interpretation. AI for Data Analysis is a seminar livestreaming December 8 with Michael Zyphur (Instats | instats.org). AI-assisted analysis in R can support epidemiologists working with research datasets and statistical displays. Participants learn to check joins, sample sizes and missing values before interpreting model output. Sensitivity analyses and independent recalculation help them assess results while retaining responsibility for causal claims.\n\nDetails and registration: https://instats.org/seminar/ai-for-data-analysis\nThe seminar page includes the full schedule and registration details.\n\n\nBest wishes\n\nMichael Zyphur\nDirector and Co-founder\nInstats | instats.org | instats.ai\n\t[[alternative HTML version deleted]]",
+      "body_snippet": "Hello R-SIG-EPI members\n\nA reminder - Epidemiological findings depend on careful checks from data preparation through interpretation. AI for Data Analysis is a seminar livestreaming December 8 with Mi",
+      "thread_id": "thread-2bcdd144697a",
+      "thread_depth": 0,
+      "month": "2026-12",
+      "source_url": "https://stat.ethz.ch/pipermail/r-sig-epi/2026-December/000697.html"
     }
   ],
   "threads": [
@@ -88,6 +105,17 @@
       "started": "2026-12-07T15:00:04Z",
       "last_reply": "2026-12-07T15:00:04Z",
       "root_message_id": "msg-b1144ac972b8"
+    },
+    {
+      "id": "thread-2bcdd144697a",
+      "subject": "AI analysis for epidemiological data - livestream seminar",
+      "message_count": 1,
+      "participants": [
+        "mzyphur m@iii@g oii i@st@ts@org"
+      ],
+      "started": "2026-12-08T15:06:49Z",
+      "last_reply": "2026-12-08T15:06:49Z",
+      "root_message_id": "msg-2bcdd144697a"
     }
   ]
 }
